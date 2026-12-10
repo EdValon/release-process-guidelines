@@ -5,6 +5,7 @@
 | 文件版本 | v0.1（讨论稿） |
 | 更新日期 | 2026年12月10日 |
 | 状态 | 方向已确认，部分细节待设计 |
+| 决策记录 | [0001 版本准出后的修正](decisions/0001-release-correction-after-exit.md) |
 | 相关文件 | [平台与业务部门三方上线流程规则](README.md) |
 
 ---
@@ -122,7 +123,7 @@ GateException(release_stage_id, gate_id, reason, requested_by, approved_by, crea
 
 ## 5. 设计二：增量冻结
 
-> 本节方向已确认，**“重开版本”的细节仍需专门设计**，见第 11 节。
+> 本节的思路已落实为 **[决策记录 0001：版本准出后的修正](decisions/0001-release-correction-after-exit.md)**。落地时，冻结与准出的粒度为**提测申请**；以下为总体思路。
 
 ### 5.1 思路
 
@@ -278,7 +279,7 @@ GateException(release_stage_id, gate_id, reason, requested_by, approved_by, crea
 
 | # | 事项 | 状态 |
 |---|---|---|
-| 1 | **重开版本 / 增量冻结的细节**：历史批次与封版记录的保存方式、SQL 计划的追加冻结、第二次准出的门禁与回归范围、与 `SUPERSEDED` / 修复版本的关系 | **重点待设计** |
+| 1 | 重开版本 / 增量冻结的细节 | **已设计**，见[决策记录 0001](decisions/0001-release-correction-after-exit.md)；其余细节见该记录第 8 节 |
 | 2 | 环境链变更时，进行中版本的迁移细节 | 待设计 |
 | 3 | SQL 兼容性检查规则的最终清单与例外流程 | 待确认 |
 | 4 | 系统自动备份与补偿 | 待专题设计 |
